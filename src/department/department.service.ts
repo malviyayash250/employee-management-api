@@ -3,8 +3,8 @@ https://docs.nestjs.com/providers#services
 */
 
 import { Injectable } from '@nestjs/common';
-import { CreateDepartmentDto } from './dto/createDepartmentDto';
-import { PrismaService } from '../prisma/prisma.service';
+import { CreateDepartmentDto } from './dto/createDepartmentDto.js';
+import { PrismaService } from '../prisma/prisma.service.js';
 
 @Injectable()
 export class DepartmentService {

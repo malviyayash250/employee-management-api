@@ -3,9 +3,9 @@ https://docs.nestjs.com/controllers#controllers
 */
 
 import { Body, Controller, Get, Param, Post } from '@nestjs/common';
-import { DepartmentService } from './department.service';
-import { CreateDepartmentDto } from './dto/createDepartmentDto';
-@Controller()
+import { DepartmentService } from './department.service.js';
+import { CreateDepartmentDto } from './dto/createDepartmentDto.js';
+@Controller('departments')
 export class DepartmentController {
     constructor(private departmentService: DepartmentService) {}
 

@@ -6,9 +6,6 @@ import {
 
 export class CreateDepartmentDto {
 
-    @IsUUID()
-    departmentId: string;
-
     @IsString()
     @IsNotEmpty()
     name: string
