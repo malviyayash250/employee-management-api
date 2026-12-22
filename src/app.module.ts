@@ -4,11 +4,13 @@ import { createObserveModule } from '@nestjs/observe';
 import { AppController } from './app.controller.js';
 import { AppService } from './app.service.js';
 import { EmployeeModule } from './employee/employee.module.js';
+import { DepartmentModule } from './department/department.module';
 
 export const { ObserveModule, ObserveInstrument } = createObserveModule();
 
 @Module({
   imports: [
+    DepartmentModule,
     PrismaModule,
     // Distributed tracing, auto-correlated logs, request/job metrics, error
     // telemetry, alarms, and more — out of the box. Sign up at https://observe.nestjs.com,
@@ -20,7 +22,9 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
     }),
     EmployeeModule,
   ],
-  controllers: [AppController],
-  providers: [AppService],
+  controllers: [
+  AppController],
+  providers: [
+   AppService],
 })
 export class AppModule { }
